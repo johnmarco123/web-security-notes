@@ -1,38 +1,35 @@
 ---
 layout: note
 title: <Topic name>
-group: server-side          # server-side | client-side | advanced
-status: in-progress         # not-started | in-progress | done
-updated: 2026-08-28
-summary: <one sentence — this is the card text on the index>
+date: 2026-12-01
+summary: <one sentence: this is the line under the title on the index>
 ---
+
+## In one sentence
+
+The whole idea, in one line.
 
 ## What it is
 
-One paragraph, in your own words, no copy-paste. If you can't write it without looking it
-up, you haven't learned it yet.
+In your own words. If you can't write it without looking it up, you haven't learned it yet.
 
-## Extensions to use
-## Why it survives code review
+## Why it keeps happening
 
-Not the definition — the internet has that. Why does this keep reaching production? What
-does the flawed mental model look like from the developer's side? This section is what
-separates your notes from every other set of notes.
+Not the definition. Why does this reach production? What does the developer's mistaken
+mental model look like?
 
-## Finding it in a live app
+## How to spot it
 
-The signal that makes you stop and look closer: a parameter shape, an error string, a timing
-difference, a response length delta, a header that shouldn't be there. Labs tell you where
-the bug is. Real targets don't. Be specific enough to act on.
+What makes you stop and look closer in a real app: a parameter shape, an error, a timing or
+length difference. Specific enough to act on.
 
-## Fixing it
+## How to fix it
 
-The actual remediation at code level, and why the obvious fix is usually wrong — blocklists,
-client-side checks, patching one endpoint instead of the authorisation layer.
+The real fix in code, and why the obvious fix (a blocklist, a client-side check, patching one
+endpoint) usually isn't enough.
 
-This is your edge. Almost nobody writing web-security notes can write this section.
-
-## Payloads worth keeping
+## Checklist
 
 ```
+[ ]
 ```

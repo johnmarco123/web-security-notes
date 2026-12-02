@@ -2,30 +2,20 @@
 layout: default
 title: null
 ---
-{% assign notes = site.pages | where: "layout", "note" %}
+{% assign writeups = site.pages | where: "layout", "note" | sort: "date" | reverse %}
 
-<div class="wrap wide">
-  <h1>Web security notes</h1>
+<div class="wrap">
+  <h1>Writeups</h1>
   <p class="lede">{{ site.description }}</p>
 
-  {% assign groups = "server-side,client-side,advanced" | split: "," %}
-  {% for g in groups %}
-    {% assign items = notes | where: "group", g | sort: "title" %}
-    {% if items.size > 0 %}
-      <div class="grp">
-        <span class="lbl">{{ g | replace: '-', ' ' }} &mdash; {{ items.size }}</span>
-        <div class="cards">
-          {% for n in items %}
-            <a class="card {{ n.status }}" href="{{ n.url | relative_url }}">
-              <div class="t">
-                <span>{{ n.title }}</span>
-              </div>
-              <div class="s">{{ n.summary }}</div>
-            </a>
-          {% endfor %}
-        </div>
-      </div>
-    {% endif %}
-  {% endfor %}
-
+  <div class="list">
+    {% for n in writeups %}
+      <a class="card" href="{{ n.url | relative_url }}">
+        <div class="t"><span>{{ n.title }}</span><span class="n">{{ n.date | date: "%b %Y" }}</span></div>
+        <div class="s">{{ n.summary }}</div>
+      </a>
+    {% else %}
+      <p>Nothing here yet.</p>
+    {% endfor %}
+  </div>
 </div>

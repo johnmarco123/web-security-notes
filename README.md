@@ -6,18 +6,16 @@ no local build step and nothing to run.
 ## Adding a topic
 
 ```bash
-cp _TEMPLATE.md access-control.md
+cp _TEMPLATE.md xss.md
 ```
 
-Fill in the frontmatter, write the four sections, commit, push. That's it.
+Fill in the frontmatter, write the sections, commit, push. That's it.
 
 ```yaml
 ---
 layout: note
 title: Access control
-group: server-side       # server-side | client-side | advanced
-status: in-progress      # not-started | in-progress | done
-updated: 2026-09-14
+date: 2026-12-01
 summary: One sentence. This is the card text on the index.
 ---
 ```

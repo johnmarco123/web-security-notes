@@ -1,11 +1,10 @@
 url: "https://johnmarco123.github.io"
 baseurl: "/web-security-notes"
 
-title: Web Security Notes
+title: Writeups
 description: >-
-  Working notes from the PortSwigger Web Security Academy — what each vulnerability
-  class is, why it survives code review, how to find it in a live application, and
-  how to fix it in code.
+  Short writeups of what I've learned about web security, one topic at a time:
+  what it is, why it happens, how to spot it, and how to fix it.
 
 exclude:
   - README.md
